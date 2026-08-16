@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Smart Care Hospital ERP",
+  "description": "Full-stack AI-powered Hospital ERP & Healthcare Management System with real MongoDB database, HRM, Payroll, Patient/Doctor/OPD/IPD management, Laboratory, Pharmacy, Billing, and Gemini AI clinical decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
